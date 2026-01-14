@@ -1,9 +1,16 @@
-dev-new branch
 # guide to creating skeleton fullstack project
+prerequisites: 
+must have python installed
+must have pip installed and configured to path
+must have react dev environment installed already
 
 clone this repository:
 
 git clone https://github.com/Troppmop/fullstack_template.git
+
+enter root folder:
+
+cd fullstack_template
 
 install backend:
 
@@ -33,7 +40,7 @@ run backend:
 cd backend
 uvicorn main:app
 
-open another terminal
+open another terminal to the project root directory
 
 run frontend:
 cd frontend
